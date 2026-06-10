@@ -1,0 +1,8 @@
+../Core/Src/apds9960.c:7:26:apds_write	1
+../Core/Src/apds9960.c:14:26:apds_read	1
+../Core/Src/apds9960.c:24:19:APDS9960_Init	16
+../Core/Src/apds9960.c:65:19:APDS9960_ReadProximity	1
+../Core/Src/apds9960.c:77:9:APDS9960_ProximityToCm	14
+../Core/Src/apds9960.c:97:19:APDS9960_ReadColor	6
+../Core/Src/apds9960.c:123:13:APDS9960_GestureName	5
+../Core/Src/apds9960.c:137:20:APDS9960_ReadGesture	16

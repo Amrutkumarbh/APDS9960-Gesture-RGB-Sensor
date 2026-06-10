@@ -1,0 +1,21 @@
+# STM32CubeIDE
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.elf
+*.bin
+*.hex
+*.lst
+
+# IDE files
+.cproject
+.project
+.settings/
+*.launch
+
+# CubeMX backup
+*.bak
